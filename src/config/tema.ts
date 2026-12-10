@@ -1,0 +1,16 @@
+export const colores = {
+  pizarra: '#1f2a37',
+  pizarraClaro: '#334155',
+  ambar: '#f59e0b',
+  ambarOscuro: '#b45309',
+  ambarSuave: '#fff4e5',
+  fondo: '#f4f5f7',
+  borde: '#e3e6ea',
+  texto: '#1f2a37',
+  textoSuave: '#5f6b7a',
+  verde: '#1e7b34',
+  verdeSuave: '#e6f4ea',
+  rojo: '#c62828',
+  rojoSuave: '#fdecec',
+  blanco: '#ffffff',
+};
